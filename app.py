@@ -469,7 +469,7 @@ def _secret_key():
     except Exception:
         return ""
 
-MODEL_NAME = "gemini-flash-lite-latest"
+MODEL_NAME = "gemini-3.5-flash-lite"
 # API credentials are loaded privately from Streamlit Secrets or environment.
 # No API-key/settings controls are shown in the judges' interface.
 api_key = os.getenv("GEMINI_API_KEY", "") or _secret_key()
